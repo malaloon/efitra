@@ -1,0 +1,13 @@
+Efitra
+Copyright 2026 Malaloon Studio
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Parts of the redaction rules are ported from Microsoft Presidio
+(https://github.com/microsoft/presidio), Copyright (c) Microsoft Corporation,
+MIT License.
+
+The installers also carry third-party programs and models (llama.cpp,
+PDFium, ONNX Runtime, SQLCipher, OpenSSL, PaddleOCR models, PII-Tracer and
+others). Their licences are collected in THIRD-PARTY-NOTICES.txt, which
+tools/package/notices.mjs writes into every installer.

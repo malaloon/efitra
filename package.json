@@ -1,0 +1,31 @@
+{
+  "name": "efitra",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test:ui": "node --test \"tests/ui/*.test.ts\"",
+    "tauri": "tauri",
+    "stage": "node tools/package/stage.mjs",
+    "package:win": "node tools/package/stage.mjs && tauri build --bundles nsis",
+    "package:mac": "node tools/package/stage.mjs && tauri build --bundles dmg"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.4"
+  }
+}

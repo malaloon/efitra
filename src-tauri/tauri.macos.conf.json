@@ -1,0 +1,33 @@
+{
+  "app": {
+    "windows": [
+      {
+        "title": "Efitra",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "transparent": true,
+        "decorations": true,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true
+      }
+    ]
+  },
+  "bundle": {
+    "createUpdaterArtifacts": false,
+    "icon": [
+      "icons/icon.icns"
+    ],
+    "resources": {
+      "bundled/root/THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt",
+      "bundled/llama/": "llama/",
+      "bundled/pdfium/": "pdfium/",
+      "bundled/ocr/": "ocr/"
+    },
+    "macOS": {
+      "signingIdentity": "-",
+      "hardenedRuntime": false
+    }
+  }
+}

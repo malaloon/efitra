@@ -1,0 +1,2 @@
+# Shell scripts run on the Mac: keep LF even in zips made on Windows.
+*.sh text eol=lf

@@ -1,0 +1,45 @@
+{
+  "app": {
+    "windows": [
+      {
+        "title": "Efitra",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "transparent": true,
+        "decorations": false
+      }
+    ]
+  },
+  "bundle": {
+    "resources": {
+      "bundled/root/DirectML.dll": "DirectML.dll",
+      "bundled/root/THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt",
+      "bundled/root/msvcp140.dll": "msvcp140.dll",
+      "bundled/root/msvcp140_1.dll": "msvcp140_1.dll",
+      "bundled/root/vcruntime140.dll": "vcruntime140.dll",
+      "bundled/root/vcruntime140_1.dll": "vcruntime140_1.dll",
+      "bundled/llama/": "llama/",
+      "bundled/pdfium/": "pdfium/",
+      "bundled/ocr/": "ocr/"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "English",
+          "French",
+          "Spanish"
+        ],
+        "displayLanguageSelector": true,
+        "customLanguageFiles": {
+          "English": "windows/English.nsh",
+          "French": "windows/French.nsh",
+          "Spanish": "windows/Spanish.nsh"
+        },
+        "installerHooks": "windows/hooks.nsh"
+      }
+    }
+  }
+}
