@@ -19,11 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/chat.png" width="32%" alt="Chat, with the three privacy modes">
-  &nbsp;
-  <img src="docs/images/journal.png" width="32%" alt="A journal">
-  &nbsp;
-  <img src="docs/images/settings.png" width="32%" alt="Settings: local models sized for the computer, and optional cloud keys">
+  <img src="docs/images/demo.gif" width="90%" alt="Private mode: Efitra finds the personal details on your computer, you review them, the cloud model only sees placeholders, and the answer comes back with the real details">
 </p>
 
 Efitra is a desktop app for asking questions about your own files. It runs a language model on your computer, so by default nothing leaves it. When you want a stronger cloud model (**Claude**, **ChatGPT**, **Mistral** or **Ollama Cloud**, with your own key), Private mode swaps your names, numbers and addresses for stand-ins first, shows you exactly what will be sent, and puts the real details back in the answer on your computer.
@@ -78,6 +74,8 @@ Two detectors whose finds are merged, so neither can leave part of a value expos
 - Rules for what a model misses or shouldn't decide: card and IBAN checksums, phone formats, amounts in many currencies, relatives ("my sister"), ages, passwords, order and policy numbers. Partly based on Microsoft Presidio's patterns (MIT).
 
 Then the local model reviews the result and can suggest more to hide, and you see every detail before anything is sent. The regression suite in `src-tauri/src/engine/redaction/suite.rs` holds adversarial cases (real phrasing, obfuscated emails, "account ending in 8823"...): a failing case means personal data would reach the cloud.
+
+**You have the last word.** Before anything is sent, Efitra shows you the text exactly as the cloud model will see it. Select any word or number to hide it too, or click a stand-in to let the cloud see that detail after all. Nothing goes out until you approve.
 
 <details>
 <summary><strong>Your data</strong></summary>
@@ -138,7 +136,11 @@ Everything runs inside the app: no Python and no separate service to install. Th
 | `mac/` | Build settings and the update file for macOS |
 </details>
 
-## Build from source
+## Build from source (for developers)
+
+**To use Efitra, you need none of this.** The installer includes everything, and the models download during setup.
+
+This section is for developers who want to look under the hood, change the code or build Efitra themselves. That takes a few tools and files on your computer, listed below.
 
 <details>
 <summary><strong>Prerequisites, run, tests and installers</strong></summary>
