@@ -5,7 +5,8 @@
 <h1 align="center">Efitra</h1>
 
 <p align="center">
-  <strong>Ask AI about your contracts, bank statements and medical letters.<br>Your personal details never leave your computer.</strong>
+  <strong>Your data stays yours. Forever.</strong><br>
+  Efitra runs on your computer and hides your personal details before the cloud sees them.
 </p>
 
 <p align="center">
