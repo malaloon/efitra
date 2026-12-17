@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in Efitra doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+        **Please don't paste personal details** (names, numbers, document text). Describe the problem with made-up examples instead.
+  - type: dropdown
+    id: system
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - Mac
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Efitra version
+      description: Settings > About shows it.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode in use
+      options:
+        - Closed (local only)
+        - Private
+        - Open
+        - Not about chat (journal, settings, install...)
+    validations:
+      required: false
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: The local model or cloud provider in use, if it matters.
+      placeholder: "Qwen 3.5 4B, or Claude"
+    validations:
+      required: false
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead. A screenshot helps (hide anything personal).
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
