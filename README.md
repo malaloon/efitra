@@ -80,7 +80,7 @@ Two detectors whose finds are merged, so neither can leave part of a value expos
 
 Then the local model reviews the result and can suggest more to hide, and you see every detail before anything is sent. The regression suite in `src-tauri/src/engine/redaction/suite.rs` holds adversarial cases (real phrasing, obfuscated emails, "account ending in 8823"...): a failing case means personal data would reach the cloud.
 
-**You have the last word.** Before anything is sent, Efitra shows you the text exactly as the cloud model will see it. Select any word or number to hide it too, or click a stand-in to let the cloud see that detail after all. Nothing goes out until you approve.
+**You have the last word.** Before anything is sent, Efitra shows you the text exactly as the cloud model will see it. Select any word in your message or in a document to hide it too, or drag over part of an image (a scan, a photo of a letter) to hide what's written there. Only the text read from an image is ever sent, never the image itself. Click a stand-in to let the cloud see that detail after all. Nothing goes out until you approve.
 
 <details>
 <summary><strong>Your data</strong></summary>
