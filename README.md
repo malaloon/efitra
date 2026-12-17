@@ -23,7 +23,11 @@
   <img src="docs/images/demo.gif" width="90%" alt="Private mode: Efitra finds the personal details on your computer, you review them, the cloud model only sees placeholders, and the answer comes back with the real details">
 </p>
 
-Efitra is a desktop app for asking questions about your own files. It runs a language model on your computer, so by default nothing leaves it. When you want a stronger cloud model (**Claude**, **ChatGPT**, **Mistral** or **Ollama Cloud**, with your own key), Private mode swaps your names, numbers and addresses for stand-ins first, shows you exactly what will be sent, and puts the real details back in the answer on your computer.
+Efitra lets you chat with your private documents.
+
+- **By default, everything stays on your computer.** A local model answers, and nothing is sent anywhere.
+- **Need a stronger model?** Use **Claude**, **ChatGPT**, **Mistral** or **Ollama Cloud** with your own key. In Private mode, Efitra first swaps your names, numbers and addresses for stand-ins, and shows you exactly what will be sent.
+- **The answer comes back with your real details,** put back on your computer. The cloud never sees them.
 
 Free and open source, by [Malaloon Studio](https://github.com/malaloon). No account, no subscription.
 
