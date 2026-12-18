@@ -202,6 +202,10 @@ pnpm tauri build --bundles nsis --config '{"bundle":{"createUpdaterArtifacts":fa
 ```
 </details>
 
+## Contact
+
+Made by Christophe at Malaloon Studio. Bug reports and ideas are welcome in [Issues](https://github.com/malaloon/efitra/issues); for anything else, reach me on [LinkedIn](https://www.linkedin.com/in/christophe-paulet/).
+
 ## License
 
 Efitra is released under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE).
