@@ -1,0 +1,2041 @@
+{
+  "chunks": 25,
+  "documents": 10,
+  "k": 5,
+  "label": "2026-11-03-main-llamacpp",
+  "median_ms": 137,
+  "queries": [
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "lease_en.md",
+          "page": 4,
+          "score": 0.5527390241622925
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.41721466183662415
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 2,
+          "score": 0.40974149107933044
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.4000891447067261
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.37794411182403564
+        }
+      ],
+      "id": "q01",
+      "lang": "en",
+      "ms": 161,
+      "query": "Can I end my lease early, and what would it cost me?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "lease_en.md",
+          "page": 2,
+          "score": 0.5528255105018616
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.5139940977096558
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 4,
+          "score": 0.4559922516345978
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.4036559462547302
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.3940366804599762
+        }
+      ],
+      "id": "q02",
+      "lang": "en",
+      "ms": 145,
+      "query": "How long does the landlord have to return my security deposit?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.3763352334499359
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.33746716380119324
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.325277179479599
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.27138301730155945
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 1,
+          "score": 0.0
+        }
+      ],
+      "id": "q03",
+      "lang": "en",
+      "ms": 121,
+      "query": "What does clause 4.3 say?",
+      "rank": 5
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.4302501976490021
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.4235765039920807
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.4189203083515167
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3681598901748657
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.3150729238986969
+        }
+      ],
+      "id": "q04",
+      "lang": "en",
+      "ms": 234,
+      "query": "What is section 7.1 of the insurance policy about?",
+      "rank": 3
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "lease_en.md",
+          "page": 2,
+          "score": 0.36710789799690247
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.3393966555595398
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 4,
+          "score": 0.0
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.0
+        }
+      ],
+      "id": "q05",
+      "lang": "en",
+      "ms": 127,
+      "query": "Am I allowed to have a dog?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.47722795605659485
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.33405670523643494
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.3037663996219635
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.28089869022369385
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.26285064220428467
+        }
+      ],
+      "id": "q06",
+      "lang": "en",
+      "ms": 137,
+      "query": "How quickly must urgent repairs like a broken heater be fixed?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.5317694544792175
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.48312249779701233
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.32565587759017944
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.2795047461986542
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.2794288098812103
+        }
+      ],
+      "id": "q07",
+      "lang": "en",
+      "ms": 130,
+      "query": "Is damage from a river overflowing covered by my home insurance?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.5135243535041809
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.4668470621109009
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.3764471709728241
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.37391093373298645
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.3696762025356293
+        }
+      ],
+      "id": "q08",
+      "lang": "en",
+      "ms": 181,
+      "query": "Policy HP-2291-0457: what is the deductible?",
+      "rank": 2
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.5903965830802917
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.36658576130867004
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.3448069989681244
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.3437606990337372
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.26771360635757446
+        }
+      ],
+      "id": "q09",
+      "lang": "en",
+      "ms": 151,
+      "query": "How long do I have to file an insurance claim after a loss?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.4442199170589447
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.35536301136016846
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.32506227493286133
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 2,
+          "score": 0.28219354152679443
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.2749318480491638
+        }
+      ],
+      "id": "q10",
+      "lang": "en",
+      "ms": 99,
+      "query": "Is my grandmother's ring covered if it is stolen?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.43876999616622925
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3425264060497284
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.33227041363716125
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.3298807144165039
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3183726668357849
+        }
+      ],
+      "id": "q11",
+      "lang": "en",
+      "ms": 121,
+      "query": "How much was the Delta ticket DL7X2Q?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.5524998903274536
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.40321335196495056
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.3717539310455322
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3235582709312439
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3223086893558502
+        }
+      ],
+      "id": "q12",
+      "lang": "en",
+      "ms": 104,
+      "query": "Why was I charged an overdraft fee?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.5148091316223145
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.48987507820129395
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.4698874056339264
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.4353110194206238
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.42814210057258606
+        }
+      ],
+      "id": "q13",
+      "lang": "en",
+      "ms": 129,
+      "query": "How much went to savings account ****1196?",
+      "rank": 4
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.544291079044342
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.5010520815849304
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.4841625392436981
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.46836546063423157
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.4551551043987274
+        }
+      ],
+      "id": "q14",
+      "lang": "en",
+      "ms": 123,
+      "query": "What was paid with check #1047?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.48665162920951843
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.48524656891822815
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.45821237564086914
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.44240090250968933
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.37631750106811523
+        }
+      ],
+      "id": "q15",
+      "lang": "en",
+      "ms": 117,
+      "query": "How much did my employer pay me in September?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.4508066475391388
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.4072227478027344
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.3756304383277893
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.33304163813591003
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.34645575284957886
+        }
+      ],
+      "id": "q16",
+      "lang": "en",
+      "ms": 133,
+      "query": "What is the amount in Box 12 code DD?",
+      "rank": 3
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.46800243854522705
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.4661064147949219
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.4478941261768341
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.35978424549102783
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.2811506688594818
+        }
+      ],
+      "id": "q17",
+      "lang": "en",
+      "ms": 141,
+      "query": "Why are my taxable wages lower than my social security wages?",
+      "rank": 2
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.4188542068004608
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3838634192943573
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.3378119468688965
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.32345449924468994
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.29505521059036255
+        }
+      ],
+      "id": "q18",
+      "lang": "en",
+      "ms": 103,
+      "query": "What is the employer's EIN?",
+      "rank": 5
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "tax_forms_en.md",
+          "page": 2,
+          "score": 0.42871686816215515
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.3235940933227539
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.31478098034858704
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.31260862946510315
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.29709914326667786
+        }
+      ],
+      "id": "q19",
+      "lang": "en",
+      "ms": 112,
+      "query": "Did I lose money on any stock sale last year?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "tax_forms_en.md",
+          "page": 2,
+          "score": 0.44504082202911377
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.35437947511672974
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.34595489501953125
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.3414146900177002
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.33784863352775574
+        }
+      ],
+      "id": "q20",
+      "lang": "en",
+      "ms": 118,
+      "query": "What was the wash sale loss disallowed on SHOP?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.4301745593547821
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.40959253907203674
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.3657331168651581
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3597140610218048
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 2,
+          "score": 0.3553081750869751
+        }
+      ],
+      "id": "q21",
+      "lang": "en",
+      "ms": 115,
+      "query": "How much interest did I pay on my home loan?",
+      "rank": 5
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.5886122584342957
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.3853650391101837
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.3685418963432312
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3453387916088104
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.2632454037666321
+        }
+      ],
+      "id": "q22",
+      "lang": "en",
+      "ms": 250,
+      "query": "Why did the doctor tell him to stop taking aspirin?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.5677098631858826
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.3726556897163391
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.3611089587211609
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.2967061996459961
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.2832987606525421
+        }
+      ],
+      "id": "q23",
+      "lang": "en",
+      "ms": 117,
+      "query": "What dose of apixaban should he take?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.5498514175415039
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.4541672468185425
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.32809028029441833
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.2988027334213257
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.26581379771232605
+        }
+      ],
+      "id": "q24",
+      "lang": "en",
+      "ms": 145,
+      "query": "How fast was his heart beating when he arrived at the emergency room?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.4902288615703583
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.36340951919555664
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3485654890537262
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.3476775884628296
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3311470150947571
+        }
+      ],
+      "id": "q25",
+      "lang": "en",
+      "ms": 132,
+      "query": "What is the CHA2DS2-VASc score?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.3680630028247833
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.33859091997146606
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.3311834931373596
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.32792341709136963
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.3276360332965851
+        }
+      ],
+      "id": "q26",
+      "lang": "en",
+      "ms": 131,
+      "query": "Which symptoms mean I should call 911?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.4180946946144104
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.3564950227737427
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.31022733449935913
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.292441189289093
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.28737133741378784
+        }
+      ],
+      "id": "q27",
+      "lang": "fr",
+      "ms": 134,
+      "query": "Combien de temps dure la période d'essai ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.37048831582069397
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.25739121437072754
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.25155675411224365
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.0
+        }
+      ],
+      "id": "q28",
+      "lang": "fr",
+      "ms": 137,
+      "query": "Combien de jours de vacances ai-je par an ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.4916475713253021
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.37145400047302246
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.3131265342235565
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.27355268597602844
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.0
+        }
+      ],
+      "id": "q29",
+      "lang": "fr",
+      "ms": 154,
+      "query": "Ai-je le droit de travailler chez un concurrent après mon départ ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.4829730689525604
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.33296290040016174
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.32760563492774963
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.31946489214897156
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 4,
+          "score": 0.29345443844795227
+        }
+      ],
+      "id": "q30",
+      "lang": "fr",
+      "ms": 161,
+      "query": "Quel préavis dois-je respecter si je démissionne ?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.45352160930633545
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.4087466597557068
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.3354189097881317
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.0
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 1,
+          "score": 0.0
+        }
+      ],
+      "id": "q31",
+      "lang": "fr",
+      "ms": 107,
+      "query": "Que dit l'article 4 du contrat ?",
+      "rank": 3
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.41071638464927673
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.40104424953460693
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.3698805570602417
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.35080671310424805
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.34651637077331543
+        }
+      ],
+      "id": "q32",
+      "lang": "fr",
+      "ms": 221,
+      "query": "Quel est le montant du prélèvement pour le contrat 4471-AU ?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.5905110239982605
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.4360211193561554
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.31862595677375793
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.26959228515625
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.25713396072387695
+        }
+      ],
+      "id": "q33",
+      "lang": "fr",
+      "ms": 143,
+      "query": "Quel est l'IBAN de Mme Moreau ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.5388554334640503
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.4842492938041687
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.36662840843200684
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3054461181163788
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.0
+        }
+      ],
+      "id": "q34",
+      "lang": "fr",
+      "ms": 161,
+      "query": "Pourquoi la banque m'a-t-elle facturé 8 euros ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.3727226257324219
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3487371504306793
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.3317633867263794
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.27942144870758057
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.2562832832336426
+        }
+      ],
+      "id": "q35",
+      "lang": "fr",
+      "ms": 149,
+      "query": "Combien la sécurité sociale m'a-t-elle remboursé ?",
+      "rank": 3
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.4421476721763611
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.43150606751441956
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3339870274066925
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.28734666109085083
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.27824538946151733
+        }
+      ],
+      "id": "q36",
+      "lang": "fr",
+      "ms": 182,
+      "query": "À quoi correspond le chèque n° 2203458 ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.548941969871521
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.48683586716651917
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.400091290473938
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.3894965350627899
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.35353901982307434
+        }
+      ],
+      "id": "q37",
+      "lang": "fr",
+      "ms": 198,
+      "query": "Quels nouveaux frais la banque va-t-elle facturer à partir d'octobre ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.4169789254665375
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.35622233152389526
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3354630768299103
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.2769458293914795
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.2700112462043762
+        }
+      ],
+      "id": "q38",
+      "lang": "fr",
+      "ms": 145,
+      "query": "Quel antibiotique ne faut-il pas prescrire à la patiente ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.4905425012111664
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3508610129356384
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.28727468848228455
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.28149116039276123
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.25850751996040344
+        }
+      ],
+      "id": "q39",
+      "lang": "fr",
+      "ms": 153,
+      "query": "Combien de fois par jour prendre le traitement de fond inhalé ?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.41927680373191833
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.4078911244869232
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.37955930829048157
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3283795714378357
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.3135834038257599
+        }
+      ],
+      "id": "q40",
+      "lang": "fr",
+      "ms": 116,
+      "query": "Quel est le VEMS de la patiente ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.586470901966095
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.44941309094429016
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.27910512685775757
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.0
+        }
+      ],
+      "id": "q41",
+      "lang": "fr",
+      "ms": 171,
+      "query": "Le métier de la patiente est-il la cause de son asthme ?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.44270846247673035
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.4384844899177551
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.28683120012283325
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.2719665467739105
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.251076340675354
+        }
+      ],
+      "id": "q42",
+      "lang": "fr",
+      "ms": 132,
+      "query": "Combien Lucas Moreau m'a-t-il viré ?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.438993901014328
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 4,
+          "score": 0.4167950749397278
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.364753782749176
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 2,
+          "score": 0.3515278995037079
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.33869799971580505
+        }
+      ],
+      "id": "q43",
+      "lang": "es",
+      "ms": 225,
+      "query": "¿Con cuánta antelación tengo que avisar si quiero dejar el piso antes de tiempo?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.2699562609195709
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.0
+        }
+      ],
+      "id": "q44",
+      "lang": "es",
+      "ms": 100,
+      "query": "¿Quién paga el IBI?",
+      "rank": 2
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 1,
+          "score": 0.3605780303478241
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.2956525385379791
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.2734760344028473
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.0
+        }
+      ],
+      "id": "q45",
+      "lang": "es",
+      "ms": 137,
+      "query": "¿Cuál es la referencia catastral de la vivienda?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.33574390411376953
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 1,
+          "score": 0.3190619647502899
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 3,
+          "score": 0.3127114176750183
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 1,
+          "score": 0.277866929769516
+        }
+      ],
+      "id": "q46",
+      "lang": "es",
+      "ms": 137,
+      "query": "¿Puedo alquilar una habitación por Airbnb?",
+      "rank": 3
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.375684529542923
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.3647598624229431
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.35460978746414185
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.3238425552845001
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.31678590178489685
+        }
+      ],
+      "id": "q47",
+      "lang": "es",
+      "ms": 117,
+      "query": "¿Cuánto cobro neto este mes?",
+      "rank": 3
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.4727058410644531
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.26828938722610474
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.2548154294490814
+        }
+      ],
+      "id": "q48",
+      "lang": "es",
+      "ms": 123,
+      "query": "¿Qué porcentaje de IRPF me retienen?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.346563458442688
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.3104429244995117
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.29845190048217773
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.2662516236305237
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.26524436473846436
+        }
+      ],
+      "id": "q49",
+      "lang": "es",
+      "ms": 142,
+      "query": "¿Por qué ha cambiado mi retención este mes?",
+      "rank": 1
+    },
+    {
+      "category": "semantic",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.3843142092227936
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3669290244579315
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.35899806022644043
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.26221489906311035
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.2523711323738098
+        }
+      ],
+      "id": "q50",
+      "lang": "es",
+      "ms": 124,
+      "query": "¿Cuántas horas extra me han pagado?",
+      "rank": 3
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.32768508791923523
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.26977112889289856
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.26146724820137024
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.25167492032051086
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.0
+        }
+      ],
+      "id": "q51",
+      "lang": "es",
+      "ms": 176,
+      "query": "¿Cuál es mi número de afiliación a la Seguridad Social?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 3,
+          "score": 0.6640363335609436
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 1,
+          "score": 0.5094651579856873
+        },
+        {
+          "doc": "contrat_travail_fr.md",
+          "page": 2,
+          "score": 0.42037007212638855
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3629439175128937
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.3407205641269684
+        }
+      ],
+      "id": "q52",
+      "lang": "en",
+      "ms": 169,
+      "query": "What does the non-compete clause in the French employment contract say?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.4475795030593872
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3496896028518677
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.3054327964782715
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.0
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 2,
+          "score": 0.0
+        }
+      ],
+      "id": "q53",
+      "lang": "en",
+      "ms": 121,
+      "query": "Which inhaler should she use during an asthma attack?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 1,
+          "score": 0.6398186683654785
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.45812615752220154
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 1,
+          "score": 0.45436713099479675
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.33838924765586853
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.3048832416534424
+        }
+      ],
+      "id": "q54",
+      "lang": "en",
+      "ms": 114,
+      "query": "What is the monthly rent for the Valencia apartment?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "nomina_es.md",
+          "page": 2,
+          "score": 0.5732970833778381
+        },
+        {
+          "doc": "nomina_es.md",
+          "page": 1,
+          "score": 0.5102468132972717
+        },
+        {
+          "doc": "tax_forms_en.md",
+          "page": 1,
+          "score": 0.42057493329048157
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.38912826776504517
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.3651994466781616
+        }
+      ],
+      "id": "q55",
+      "lang": "en",
+      "ms": 133,
+      "query": "How much income tax was withheld from the Spanish payslip?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 2,
+          "score": 0.4015393853187561
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 2,
+          "score": 0.3749116063117981
+        },
+        {
+          "doc": "discharge_summary_en.md",
+          "page": 1,
+          "score": 0.33238744735717773
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.32288506627082825
+        },
+        {
+          "doc": "compte_rendu_medical_fr.md",
+          "page": 1,
+          "score": 0.3003961443901062
+        }
+      ],
+      "id": "q56",
+      "lang": "fr",
+      "ms": 196,
+      "query": "Quels médicaments ont été arrêtés à la sortie de l'hôpital ?",
+      "rank": 1
+    },
+    {
+      "category": "cross",
+      "hits": [
+        {
+          "doc": "home_insurance_en.md",
+          "page": 2,
+          "score": 0.4751623570919037
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 1,
+          "score": 0.4161521792411804
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.29931938648223877
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.2737375497817993
+        },
+        {
+          "doc": "contrato_arrendamiento_es.md",
+          "page": 2,
+          "score": 0.2642146348953247
+        }
+      ],
+      "id": "q57",
+      "lang": "es",
+      "ms": 179,
+      "query": "¿La póliza de hogar cubre los daños por terremoto?",
+      "rank": 1
+    },
+    {
+      "category": "exact",
+      "hits": [
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 1,
+          "score": 0.29444682598114014
+        },
+        {
+          "doc": "releve_bancaire_fr.md",
+          "page": 2,
+          "score": 0.2609057128429413
+        },
+        {
+          "doc": "bank_statement_en.md",
+          "page": 1,
+          "score": 0.0
+        },
+        {
+          "doc": "home_insurance_en.md",
+          "page": 3,
+          "score": 0.0
+        },
+        {
+          "doc": "lease_en.md",
+          "page": 3,
+          "score": 0.0
+        }
+      ],
+      "id": "q58",
+      "lang": "en",
+      "ms": 88,
+      "query": "What did Marcus Lee send me?",
+      "rank": 3
+    }
+  ],
+  "queries_file": "queries.json",
+  "summary": {
+    "all": {
+      "hit_at_1": 0.7413793206214905,
+      "hit_at_3": 0.931034505367279,
+      "hit_at_5": 1.0,
+      "mrr": 0.8278734683990479,
+      "n": 58
+    },
+    "category=cross": {
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 1.0,
+      "n": 6
+    },
+    "category=exact": {
+      "hit_at_1": 0.5909090638160706,
+      "hit_at_3": 0.8636363744735718,
+      "hit_at_5": 1.0,
+      "mrr": 0.7265151143074036,
+      "n": 22
+    },
+    "category=semantic": {
+      "hit_at_1": 0.800000011920929,
+      "hit_at_3": 0.9666666388511658,
+      "hit_at_5": 1.0,
+      "mrr": 0.8677778840065002,
+      "n": 30
+    },
+    "lang=en": {
+      "hit_at_1": 0.7096773982048035,
+      "hit_at_3": 0.8709677457809448,
+      "hit_at_5": 1.0,
+      "mrr": 0.801612913608551,
+      "n": 31
+    },
+    "lang=es": {
+      "hit_at_1": 0.6000000238418579,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 0.75,
+      "n": 10
+    },
+    "lang=fr": {
+      "hit_at_1": 0.8823529481887817,
+      "hit_at_3": 1.0,
+      "hit_at_5": 1.0,
+      "mrr": 0.9215686321258545,
+      "n": 17
+    }
+  }
+}

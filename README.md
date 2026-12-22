@@ -114,6 +114,8 @@ Then the local model reviews the result and can suggest more to hide, and you se
 
 Everything runs inside the app: no Python and no separate service to install. The two `llama-server` processes listen on a free local port and only answer requests carrying a key made at start, so other programs on the computer can't use them. They stop with the app, even after a crash.
 
+How the search and the embedding model were chosen, with the test data, code and every run: [`eval/`](eval).
+
 <details>
 <summary><strong>Source map</strong></summary>
 
@@ -129,6 +131,7 @@ Everything runs inside the app: no Python and no separate service to install. Th
 | `src-tauri/src/engine/pii_tracer.rs` | PII-Tracer through ONNX Runtime |
 | `src-tauri/src/engine/parse.rs`, `pdf_text.rs`, `ocr.rs` | Reading documents, PDF text layout, OCR |
 | `src-tauri/src/engine/vector.rs` | Passages, embeddings, hybrid search |
+| `src-tauri/src/engine/rag_eval.rs` | Document search eval (see `eval/rag/`) |
 | `src-tauri/src/engine/tables/` | Spreadsheets kept as tables, and the computations on them |
 | `src-tauri/src/engine/integrity.rs` | Checks the bundled programs and the models against known hashes |
 | `src-tauri/src/engine/app_lock.rs` | App lock: password check, and refusing every request while locked |

@@ -16,6 +16,8 @@ pub mod models;
 pub mod ocr;
 pub mod parse;
 pub mod pdf_text;
+#[cfg(test)]
+mod rag_eval;
 pub mod pii_tracer;
 pub mod redaction;
 pub mod remote;
